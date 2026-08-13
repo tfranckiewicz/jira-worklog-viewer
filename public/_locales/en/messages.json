@@ -1,0 +1,6 @@
+{
+  "extDescription": {
+    "message": "Timesheet and Jira worklogs using your active browser session or an API token.",
+    "description": "Extension description shown on the extensions page and store listing."
+  }
+}

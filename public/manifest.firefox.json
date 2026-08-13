@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Worklog Viewer",
+  "version": "0.2",
+  "default_locale": "en",
+  "description": "__MSG_extDescription__",
+  "action": {
+    "default_title": "Jira Worklog Viewer",
+    "default_popup": "index.html"
+  },
+  "host_permissions": ["https://*.atlassian.net/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{a235f1ed-cbb0-4020-ba26-11cd5b0352b9}",
+      "data_collection_permissions": {
+        "required": ["authenticationInfo", "personallyIdentifyingInfo"]
+      }
+    }
+  }
+}
